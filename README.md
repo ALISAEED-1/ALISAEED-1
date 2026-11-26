@@ -4,6 +4,17 @@
 
 I build mobile apps with Flutter and Dart on Firebase and REST APIs. Most recently I kept a real-time Firestore app running on a network that blocked gRPC by routing its traffic over the Firestore REST API — the live polls, vote counts and feeds shipped instead of being cut.
 
+<p align="center">
+  <a href="assets/portfolio-intro.mp4">
+    <img src="assets/portfolio-intro-preview.webp" width="360" alt="A 20-second tour of my portfolio: 8 Flutter projects, the bugs I hit and how I solved them. Click to watch with sound.">
+  </a>
+</p>
+<p align="center">
+  <a href="assets/portfolio-intro.mp4"><b>▶ Watch the 20-second tour (sound on)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://alisaeed-dev.alisaeed795555.workers.dev/"><b>Open my portfolio ↗</b></a>
+</p>
+
 ---
 
 ## What I work with
